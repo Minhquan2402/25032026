@@ -3,11 +3,11 @@ let productsSchema = mongoose.Schema({
 
     title: {
         type: String,
-        required: [true, "title khong duoic rong"],
+        required: [true, "title khong duoc de trong"],
         unique: true
     }, slug: {
         type: String,
-        required: [true, "slug khong duoic rong"],
+        required: [true, "slug khong duoc rong"],
         unique: true
     },
     price: {
